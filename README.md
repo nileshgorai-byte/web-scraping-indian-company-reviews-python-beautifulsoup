@@ -38,11 +38,10 @@ This dataset can be useful for:
 ```
 web-scraping-ambitionbox/
 │
-├── ambitionbox_scraper.ipynb   # Main notebook for scraping and cleaning
+├── demo.ipynb   # Main notebook for scraping and cleaning
 ├── data/
-│   └── company_reviews.csv      # Output file
+│   └── demo_company_list.csv      # Output file
 ├── README.md                    # Project documentation
-└── requirements.txt             # Python dependencies (optional)
 ```
 
 ---
@@ -51,8 +50,8 @@ web-scraping-ambitionbox/
 
 1. **Clone this repository**
    ```bash
-   git clone https://github.com/yourusername/web-scraping-ambitionbox.git
-   cd web-scraping-ambitionbox
+   git clone https://github.com/nileshgorai-byte/web-scraping-indian-company-reviews-python-beautifulsoup
+   cd web-scraping-indian-company-reviews-python-beautifulsoup
    ```
 
 2. **Install dependencies**
@@ -62,12 +61,12 @@ web-scraping-ambitionbox/
 
 3. **Run the Jupyter notebook**
    ```bash
-   jupyter notebook ambitionbox_scraper.ipynb
+   jupyter notebook demo.ipynb
    ```
 
 4. The cleaned data will be saved as:
    ```
-   /data/company_reviews.csv
+   /data/demo_company_list.csv
    ```
 
 ---
@@ -88,8 +87,7 @@ web-scraping-ambitionbox/
   - Company size  
   - CEO approval rating  
   - Review snippets or summaries  
-- Implement **pagination** and **proxy rotation** for larger-scale scraping.  
-- Schedule regular scraping runs for updated insights.
+
 
 ---
 
